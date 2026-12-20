@@ -1,0 +1,13 @@
+{
+  "$schema": "https://mintlify.com/schemas/docs.json",
+  "name": "MLT Test",
+  "colors": {
+    "primary": "#16A34A"
+  },
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": ["index"]
+    }
+  ]
+}
